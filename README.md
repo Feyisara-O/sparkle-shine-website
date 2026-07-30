@@ -25,7 +25,7 @@ sparkle-shine/
 │   ├── modal.js               # Multi-step booking modal with validation
 │   └── image-fallback.js      # Graceful handling for not-yet-uploaded images
 ├── assets/                  # Place production image/media assets here
-└── IMAGE_PROMPTS.md         # Image generation reference (see note below)
+
 ```
 
 ## Local Development
@@ -45,7 +45,7 @@ Because the site uses native ES modules (`<script type="module">`), it must be s
 
 ## Deployment
 
-This is a fully static site. Deploy the contents of the project root (excluding `IMAGE_PROMPTS.md` if desired) to any static host:
+This is a fully static site. Deploy the contents of the project root to any static host:
 
 - **Netlify / Vercel:** drag-and-drop the folder or connect the repo; no build command needed.
 - **GitHub Pages:** push to a repo and enable Pages on the root or `/docs` directory.
@@ -79,4 +79,3 @@ Built to WCAG 2.2 AA. Notable implementation details:
 
 ## Notes
 
-Image assets are not included in this repository. See `IMAGE_PROMPTS.md` for the full list of image slots used across the site and their intended content.
